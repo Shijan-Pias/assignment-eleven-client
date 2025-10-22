@@ -3,6 +3,7 @@ import Banner from '../shared/Banner';
 import Feature from '../shared/Feature';
 import HowItWorks from '../../ExtraSection/HowIt';
 import ImpactSection from '../../ExtraSection/ImpackSection';
+import AboutUs from '../shared/About';
 
 
 const foodsPromise = fetch('https://food-shearing-server.vercel.app/featured-Foods').then(res => res.json())
@@ -16,6 +17,7 @@ const Home = () => {
             </Suspense>
             <HowItWorks></HowItWorks>
             <ImpactSection></ImpactSection>
+            <AboutUs></AboutUs>
 
 
         </div>

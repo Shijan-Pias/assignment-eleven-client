@@ -14,7 +14,7 @@ const Banner = () => {
     ];
 
     return (
-        <div className="h-[80vh] flex items-center justify-center bg-yellow-50 mx-20 rounded-2xl my-10"  style={{ backgroundImage: "url('https://source.unsplash.com/1920x1080/?foods')" }}>
+        <div className="h-[80vh]  flex items-center justify-center bg-yellow-50 mx-20 rounded-2xl my-10"  style={{ backgroundImage: "url('https://source.unsplash.com/1920x1080/?foods')" }}>
             <motion.div
                 initial={{ opacity: 0, y: -50 }}
                 animate={{ opacity: 1, y: 0 }}
